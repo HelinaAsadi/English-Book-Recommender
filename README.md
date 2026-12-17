@@ -15,7 +15,6 @@ Models:
 - [Model for Sentiment Analysis](https://huggingface.co/j-hartmann/emotion-english-distilroberta-base)
 
 Credit: [FreeCodeCamp's Youtube Tutorial](https://youtu.be/Q7mS1VHm3Yw?si=5TQ31s73IO02v6-U)
-
-
+<br />
 **See full documentation in Persian [here](https://drive.google.com/file/d/1StfVkdyf_PkqDVS1jfL2jG94xLstAOOv/view?usp=drive_link).**
 
