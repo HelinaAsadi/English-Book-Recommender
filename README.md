@@ -11,7 +11,7 @@ The projects includes 5 main components:
 Data: [7k books with metadata from kaggle](https://www.kaggle.com/datasets/dylanjcastillo/7k-books-with-metadata/data)  
 
 Models:
-- [Sentence Transformers Model]([https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2))
+- [Sentence Transformers Model](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2)
 - [Model for Sentiment Analysis](https://huggingface.co/j-hartmann/emotion-english-distilroberta-base)
 
 Credit: [FreeCodeCamp's Youtube Tutorial](https://youtu.be/Q7mS1VHm3Yw?si=5TQ31s73IO02v6-U)
