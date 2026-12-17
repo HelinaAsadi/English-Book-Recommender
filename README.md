@@ -9,6 +9,11 @@ The projects includes 5 main components:
 4. Using text xlassification to do sentiment analysis and label each book with its corresponding tone/vibe.
 5. Integrating semantic similarity, category classification, and sentiment signals into an interactive Gradio interface for book exploration.
 
+<img width="940" height="566" alt="image" src="https://github.com/user-attachments/assets/3cd209c6-9a9b-4b3b-b3e8-8035f49ce075" />
+
+
+<img width="940" height="536" alt="image" src="https://github.com/user-attachments/assets/6d93b985-7720-42b3-aebf-77c4631456b9" />
+
 
 Data: [7k books with metadata from kaggle](https://www.kaggle.com/datasets/dylanjcastillo/7k-books-with-metadata/data)  
 
