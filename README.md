@@ -9,20 +9,14 @@ The projects includes 5 main components:
 4. Using text xlassification to do sentiment analysis and label each book with its corresponding tone/vibe.
 5. Integrating semantic similarity, category classification, and sentiment signals into an interactive Gradio interface for book exploration.
 
-<br />
-<br />
-<br />
-Data: [7k books with metadata from kaggle](https://www.kaggle.com/datasets/dylanjcastillo/7k-books-with-metadata/data)
-<br />
-<br />
+
+Data: [7k books with metadata from kaggle](https://www.kaggle.com/datasets/dylanjcastillo/7k-books-with-metadata/data)  
+
 Models:
 * [Sentence Transformers Model](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2)
 * [Model for Sentiment Analysis](https://huggingface.co/j-hartmann/emotion-english-distilroberta-base)
-<br />
-<br />
+  
 Credit: [FreeCodeCamp's Youtube Tutorial](https://youtu.be/Q7mS1VHm3Yw?si=5TQ31s73IO02v6-U)
-<br />
-<br />
-<br />
+
 **See full documentation in Persian [here](https://drive.google.com/file/d/1StfVkdyf_PkqDVS1jfL2jG94xLstAOOv/view?usp=drive_link).**
 
